@@ -4,7 +4,7 @@ This wiki will contain help and technical documentation for the Beocreate 2 proj
 
 ### Help Topics
 
-* Find and connect to your product
+* [Find and connect to your product](https://github.com/bang-olufsen/create/wiki/Find-Your-Product)
 
 ### Technical Documentation
 
