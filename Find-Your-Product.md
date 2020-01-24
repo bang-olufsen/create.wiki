@@ -1,5 +1,3 @@
-# Find Your Product
-
 To set up your Beocreate 2 sound system, you need to access its web-based setup interface. There are two ways to do this: with Beocreate Connect or via a web browser.
 
 ## Connect with Beocreate Connect
