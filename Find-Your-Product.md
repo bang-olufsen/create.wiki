@@ -1,8 +1,8 @@
 # Find Your Product
 
-There are two ways to connect to a Beocreate 2 sound system: with Beocreate Connect or via a web browser.
+To set up your Beocreate 2 sound system, you need to access its web-based setup interface. There are two ways to do this: with Beocreate Connect or via a web browser.
 
-## Connect Using Beocreate Connect
+## Connect with Beocreate Connect
 
 If you're using Beocreate Connect, it should automatically discover Beocreate 2 sound systems on your network. Sometimes things don't work as expected and the product isn't found. The following steps can help you resolve this issue.
 
