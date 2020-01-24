@@ -2,7 +2,7 @@
 
 There are two ways to connect to a Beocreate 2 sound system: with Beocreate Connect or via a web browser.
 
-## Using Beocreate Connect
+## Connect Using Beocreate Connect
 
 If you're using Beocreate Connect, it should automatically discover Beocreate 2 sound systems on your network. Sometimes things don't work as expected and the product isn't found. The following steps can help you resolve this issue.
 
@@ -16,7 +16,7 @@ Make sure that your computer is on the same network as the sound system.
 
 If the sound system can't connect to a network by itself, it will automatically start its setup hotspot which you should connect to for checking network settings. The hotspot name is similar to **Beocreate\_Setup\_abc12d3**.
 
-## Connect Using a Web Browser
+## Connect via a Web Browser
 
 You can type the address of the product manually into a web browser to access the user interface.
 
