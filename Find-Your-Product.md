@@ -6,7 +6,7 @@ If you're using Beocreate Connect, it should automatically discover Beocreate 2 
 
 ### Discover Again
 
-Sometimes the products may not update to the grid in Beocreate Connect. In this case, click the Refresh button in the toolbar.
+Sometimes the products may not update to the grid in Beocreate Connect. In this case, click the Refresh button in the toolbar when in the main menu.
 
 ### Check Network Connection
 
