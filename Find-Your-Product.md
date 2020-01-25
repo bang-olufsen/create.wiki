@@ -4,15 +4,15 @@ To set up your Beocreate 2 sound system, you need to access its web-based setup 
 
 If you're using Beocreate Connect, it should automatically discover Beocreate 2 sound systems on your network. Sometimes things don't work as expected and the product isn't found. The following steps can help you resolve this issue.
 
-### Look for Products Again
+### Discover Again
 
-Sometimes the products may not update to the grid in Beocreate Connect. In this case, select *Look for Products Again* from the File menu to perform a new search.
+Sometimes the products may not update to the grid in Beocreate Connect. In this case, move your mouse over the "Products" heading and select "Discover Again".
 
 ### Check Network Connection
 
 Make sure that your computer is on the same network as the sound system.
 
-If the sound system can't connect to a network by itself, it will automatically start its setup hotspot which you should connect to for checking network settings. The hotspot name is similar to **Beocreate\_Setup\_abc12d3**.
+If the sound system can't connect to a network by itself, it will automatically start its setup hotspot. The hotspot name is similar to **Beocreate\_Setup\_abc12d3**. Connect to this hotspot and the product should appear in Beocreate Connect in a moment.
 
 ## Connect via a Web Browser
 
