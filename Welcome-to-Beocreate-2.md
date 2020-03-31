@@ -1,5 +1,3 @@
-# Welcome to Beocreate 2
-
 Getting started with Beocreate 2 and Beocreate 4-Channel Amplifier is easy and takes just a few moments. Follow this guide to get started.
 
 The guide also applies to upgrading from old versions of Beocreate software. Because Beocreate 2 is all-new, settings from the old installation can't be preserved.
