@@ -34,7 +34,7 @@ When you tap/click **Finish Setup**, the product is ready to play.
 * Find out the different ways you can play music through your speakers in the Sources screen.
 * Beocreate 2 comes with powerful tools for curating your sound. You can find these in the Sound screen. Quickly tweak the sound with listening modes or go in depth with parametric equalisers (perfect for your own custom speakers!).
 
-### Access setup interace again
+### Access setup interface again
 * Point your web browser to an address made up of your speaker name and **.local**. Note: special/accented/Scandinavian characters (e.g. åäöø) will be removed and spaces replaced with hyphens. For example, a speaker named **Beo Keittiö** can be reached at **beo-keitti.local**.
 
 ## Let us know what you think!
