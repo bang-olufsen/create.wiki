@@ -5,7 +5,7 @@ The guide also applies to upgrading from old versions of Beocreate software. Bec
 ## Download and install
 
 1. Beocreate 2 is part of HiFiBerryOS. Go to the [HiFiBerryOS download page](https://www.hifiberry.com/hifiberryos/) to download the correct version for your Raspberry Pi. Unpack the downloaded zip archive.
-2. Use [Etcher](https://www.balena.io/etcher/) another similar tool to write the HiFiBerryOS image to an SD card that's 4 GB or larger. _Note:_ if the card contains a previous Beocreate software version, this will be overwritten.
+2. Use [Etcher](https://www.balena.io/etcher/) or another similar tool to write the HiFiBerryOS image to an SD card that's 4 GB or larger. _Note:_ if the card contains a previous Beocreate software version, this will be overwritten.
 3. When done, safely remove the card from your computer or SD card reader.
 
 ## Slot in and power up
@@ -35,7 +35,7 @@ When you tap/click **Finish Setup**, the product is ready to play.
 * Beocreate 2 comes with powerful tools for curating your sound. You can find these in the Sound screen. Quickly tweak the sound with listening modes or go in depth with parametric equalisers (perfect for your own custom speakers!).
 
 ### Access setup interace again
-* Point your web browser to an address made up of your speaker name and **.local**. Note: special/accented/Scandinavian characters (e.g. åäöø) will be removed and spaces replaced with hyphens. For example, a speaker named **Beo Keittiö** can be reached at **beo-keitti.local**
+* Point your web browser to an address made up of your speaker name and **.local**. Note: special/accented/Scandinavian characters (e.g. åäöø) will be removed and spaces replaced with hyphens. For example, a speaker named **Beo Keittiö** can be reached at **beo-keitti.local**.
 
 ## Let us know what you think!
 
