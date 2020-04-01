@@ -5,7 +5,7 @@ The guide also applies to upgrading from old versions of Beocreate software. Bec
 ## Download and install
 
 1. Beocreate 2 is part of HiFiBerryOS. Go to the [HiFiBerryOS download page](https://www.hifiberry.com/hifiberryos/) to download the correct version for your Raspberry Pi. Unpack the downloaded zip archive.
-2. Use [Etcher](https://www.balena.io/etcher/) or another similar tool to write the HiFiBerryOS image to an SD card that's 4 GB or larger. _Note:_ if the card contains a previous Beocreate software version, this will be overwritten.
+2. Use [Etcher](https://www.balena.io/etcher/) or another similar tool to write the HiFiBerryOS image to an SD card that's 4 GB or larger. _Note:_ if the card contains a previous Beocreate software version or any other data, it will be erased.
 3. When done, safely remove the card from your computer or SD card reader.
 
 ## Slot in and power up
